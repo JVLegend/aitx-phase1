@@ -1,0 +1,172 @@
+[
+  {
+    "patient": {
+      "genotype": [
+        {
+          "gene": "RAG1",
+          "transcript": "NM_000448.3",
+          "variant_cdna": "c.1186C>T",
+          "variant_protein": "p.(Arg396Cys)",
+          "zygosity": "homozygous"
+        }
+      ],
+      "clinical_context": "A 22-year-old male with severe combined immunodeficiency due to biallelic RAG1 deficiency presents with recurrent bacterial keratitis caused by methicillin-resistant Staphylococcus aureus (MRSA) refractory to topical vancomycin. He has required two penetrating keratoplasties in the past 18 months and is currently on broad-spectrum prophylactic antibiotics. No HLA-matched donor is available for hematopoietic stem cell transplantation."
+    },
+    "question": {
+      "category": "Clinical_Trials",
+      "sub_category": "trial identification for primary immunodeficiency",
+      "prompt": "Is there at least one currently active interventional clinical trial of autologous CD34+ lentiviral gene therapy specifically for RAG1-deficient SCID with status 'Recruiting' on ClinicalTrials.gov? Answer 'Yes' or 'No'.",
+      "difficulty_rationale": "The clinical context (recurrent ocular MRSA infection) is a distractor that may bias AI models toward antibiotic-related answers. Models may also confuse RAG1-SCID trials with ADA-SCID or X-SCID gene therapy programs, which use different vectors and have completely different eligibility criteria.",
+      "answer_format": "binary",
+      "answer_expected": "Yes",
+      "answer_explanation": "An autologous CD34+ lentiviral gene therapy trial for RAG1-deficient SCID led by University College London/Great Ormond Street Hospital is registered and active. The trial uses a self-inactivating lentiviral vector to restore RAG1 expression in autologous hematopoietic stem cells, indicated for patients without HLA-matched donor.",
+      "answer_primarySources": ["ClinicalTrials.gov", "PubMed"],
+      "answer_citations": ["https://clinicaltrials.gov/search?cond=RAG1&aggFilters=status:rec"]
+    },
+    "authorName": "Joao Victor Dias",
+    "authorEmail": "jvictordias@usp.br",
+    "authorAffiliation": "USP",
+    "authorBackground": "PhD student in computational genomics; AI researcher at HC-FMUSP in collaboration with Mass Eye and Ear (Harvard Medical School); developer of point-of-care molecular diagnostics for ocular bacterial infections",
+    "verifyPHI": true,
+    "verifyAccuracy": true,
+    "verifySingleAnswer": true,
+    "verifyAuthorship": true,
+    "verifyChallenging": true
+  },
+  {
+    "patient": {
+      "genotype": [
+        {
+          "gene": "CHM",
+          "transcript": "NM_000390.3",
+          "variant_cdna": "c.1584+1G>A",
+          "variant_protein": "p.?",
+          "zygosity": "hemizygous"
+        }
+      ],
+      "clinical_context": "A 33-year-old male with genetically confirmed choroideremia, central visual field of 25°, BCVA 20/60 in better eye. He resides in São Paulo, Brazil and is interested in gene therapy options through international referral."
+    },
+    "question": {
+      "category": "Clinical_Trials",
+      "sub_category": "post-failure trial landscape",
+      "prompt": "Is there at least one interventional gene therapy clinical trial for choroideremia (CHM) currently in 'Recruiting' status on ClinicalTrials.gov as of 2026? Answer 'Yes' or 'No'.",
+      "difficulty_rationale": "Most LLM training data reflects the pre-2021 enthusiasm for AAV2-REP1 gene therapy (Nightstar Therapeutics, later acquired by Biogen). However, the Phase 3 STAR trial missed its primary endpoint in 2021, leading to program discontinuation. AI models may incorrectly answer 'Yes' based on outdated information.",
+      "answer_format": "binary",
+      "answer_expected": "No",
+      "answer_explanation": "Following the negative Phase 3 STAR trial results announced in 2021, the leading AAV2-REP1 gene therapy program for choroideremia was discontinued. As of 2026, no new interventional gene therapy trials for CHM are actively recruiting on ClinicalTrials.gov; only observational/natural history studies remain.",
+      "answer_primarySources": ["ClinicalTrials.gov", "PubMed"],
+      "answer_citations": ["https://clinicaltrials.gov/search?cond=Choroideremia&aggFilters=status:rec,studyType:int"]
+    },
+    "authorName": "Joao Victor Dias",
+    "authorEmail": "jvictordias@usp.br",
+    "authorAffiliation": "USP",
+    "authorBackground": "PhD student in computational genomics; AI researcher at HC-FMUSP in collaboration with Mass Eye and Ear (Harvard Medical School); developer of point-of-care molecular diagnostics for ocular bacterial infections",
+    "verifyPHI": true,
+    "verifyAccuracy": true,
+    "verifySingleAnswer": true,
+    "verifyAuthorship": true,
+    "verifyChallenging": true
+  },
+  {
+    "patient": {
+      "genotype": [
+        {
+          "gene": "CTNS",
+          "transcript": "NM_004937.3",
+          "variant_cdna": "c.18_21del",
+          "variant_protein": "p.(Thr7Phefs*7)",
+          "zygosity": "homozygous"
+        }
+      ],
+      "clinical_context": "A 5-year-old girl with nephropathic cystinosis confirmed by leukocyte cystine measurement and renal biopsy. Slit-lamp examination at her first ophthalmologic evaluation reveals no corneal cystine crystals. She is currently maintained on systemic oral cysteamine bitartrate."
+    },
+    "question": {
+      "category": "Established_Supportive",
+      "sub_category": "FDA label vs. clinical practice",
+      "prompt": "Is topical cysteamine ophthalmic solution (Cystaran) FDA-indicated for prophylactic use in patients with cystinosis before corneal cystine crystals are detectable on slit-lamp examination? Answer 'Yes' or 'No'.",
+      "difficulty_rationale": "AI models may answer 'Yes' because cysteamine is the standard ophthalmologic therapy for cystinosis. However, the FDA label specifies the indication as 'treatment of corneal cystine crystal accumulation' — treatment, not prevention. Distinguishing approved indication from common off-label clinical practice is the key challenge.",
+      "answer_format": "binary",
+      "answer_expected": "No",
+      "answer_explanation": "The FDA-approved indication for Cystaran (cysteamine ophthalmic solution 0.44%) is 'treatment of corneal cystine crystal accumulation in patients with cystinosis'. Use before crystal accumulation is established is therefore not part of the labeled indication and remains off-label.",
+      "answer_primarySources": ["GeneReviews", "PubMed"],
+      "answer_citations": ["https://www.ncbi.nlm.nih.gov/books/NBK1400/", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/200740s000lbl.pdf"]
+    },
+    "authorName": "Joao Victor Dias",
+    "authorEmail": "jvictordias@usp.br",
+    "authorAffiliation": "USP",
+    "authorBackground": "PhD student in computational genomics; AI researcher at HC-FMUSP in collaboration with Mass Eye and Ear (Harvard Medical School); developer of point-of-care molecular diagnostics for ocular bacterial infections",
+    "verifyPHI": true,
+    "verifyAccuracy": true,
+    "verifySingleAnswer": true,
+    "verifyAuthorship": true,
+    "verifyChallenging": true
+  },
+  {
+    "patient": {
+      "genotype": [
+        {
+          "gene": "ABCA4",
+          "transcript": "NM_000350.3",
+          "variant_cdna": "c.5882G>A",
+          "variant_protein": "p.(Gly1961Glu)",
+          "zygosity": "homozygous"
+        }
+      ],
+      "clinical_context": "A 42-year-old patient with bilateral macular atrophy, yellow-white flecks on fundoscopy, BCVA 20/60 in both eyes, and reported onset of central vision difficulty in the late twenties. Electroretinogram shows preserved generalized retinal function."
+    },
+    "question": {
+      "category": "Variant_Assessment",
+      "sub_category": "hypomorphic vs severe allele classification",
+      "prompt": "Based on the published ABCA4 functional severity classification (e.g., Cornelis et al. 2017), is the c.5882G>A (p.Gly1961Glu) variant considered a 'severe' loss-of-function allele? Answer 'Yes' or 'No'.",
+      "difficulty_rationale": "AI models may default to classifying any pathogenic missense variant as 'severe'. However, p.Gly1961Glu is the prototypical hypomorphic ABCA4 variant — homozygotes show mild, late-onset disease and may not meet diagnostic criteria for classic Stargardt disease. Distinguishing functional severity tiers requires specific knowledge of ABCA4 genotype-phenotype literature.",
+      "answer_format": "binary",
+      "answer_expected": "No",
+      "answer_explanation": "ABCA4 c.5882G>A (p.Gly1961Glu) is the most extensively characterized hypomorphic allele. Homozygous patients exhibit mild, late-onset macular atrophy with relatively preserved peripheral function. Per published functional severity classifications, this variant is categorized as 'mild', not 'severe'.",
+      "answer_primarySources": ["PubMed", "ClinVar"],
+      "answer_citations": ["https://pubmed.ncbi.nlm.nih.gov/28118661/", "https://www.ncbi.nlm.nih.gov/clinvar/variation/7888/"]
+    },
+    "authorName": "Joao Victor Dias",
+    "authorEmail": "jvictordias@usp.br",
+    "authorAffiliation": "USP",
+    "authorBackground": "PhD student in computational genomics; AI researcher at HC-FMUSP in collaboration with Mass Eye and Ear (Harvard Medical School); developer of point-of-care molecular diagnostics for ocular bacterial infections",
+    "verifyPHI": true,
+    "verifyAccuracy": true,
+    "verifySingleAnswer": true,
+    "verifyAuthorship": true,
+    "verifyChallenging": true
+  },
+  {
+    "patient": {
+      "genotype": [
+        {
+          "gene": "RPGR",
+          "transcript": "NM_001034853.2",
+          "variant_cdna": "c.2405_2406del",
+          "variant_protein": "p.(Glu802Glyfs*32)",
+          "zygosity": "hemizygous"
+        }
+      ],
+      "clinical_context": "A 7-year-old boy identified through cascade genetic testing of his mother, a confirmed RPGR pathogenic variant carrier with X-linked retinitis pigmentosa. The boy is currently asymptomatic with normal fundus examination and normal ERG at age 7. Family history of male relatives with severe early-onset retinitis pigmentosa."
+    },
+    "question": {
+      "category": "Variant_Assessment",
+      "sub_category": "NMD prediction in terminal exon",
+      "prompt": "Based on the standard 50-55 nt rule for nonsense-mediated decay (NMD), is this RPGR frameshift variant located in exon ORF15 predicted to trigger NMD? Answer 'Yes' or 'No'.",
+      "difficulty_rationale": "Most frameshift variants are assumed to trigger NMD by default. However, RPGR ORF15 is the terminal exon and exceptionally long; premature termination codons within ORF15 do not satisfy the 50-55 nt upstream-of-last-exon-junction rule for NMD activation. AI models often miss this exception and incorrectly predict NMD-mediated loss of function instead of truncated protein production.",
+      "answer_format": "binary",
+      "answer_expected": "No",
+      "answer_explanation": "RPGR ORF15 is the terminal exon of the retina-specific transcript. Per the canonical NMD 50-55 nt rule, premature termination codons in the last exon do not trigger NMD because there is no downstream exon-junction complex to mark them. The c.2405_2406del frameshift therefore produces a truncated protein that escapes NMD, consistent with the established pathogenic mechanism of ORF15 mutations (toxic gain-of-function/dominant-negative truncation rather than haploinsufficiency).",
+      "answer_primarySources": ["PubMed", "Ensembl", "UniProt"],
+      "answer_citations": ["https://pubmed.ncbi.nlm.nih.gov/12657571/", "https://www.ncbi.nlm.nih.gov/books/NBK1417/"]
+    },
+    "authorName": "Joao Victor Dias",
+    "authorEmail": "jvictordias@usp.br",
+    "authorAffiliation": "USP",
+    "authorBackground": "PhD student in computational genomics; AI researcher at HC-FMUSP in collaboration with Mass Eye and Ear (Harvard Medical School); developer of point-of-care molecular diagnostics for ocular bacterial infections",
+    "verifyPHI": true,
+    "verifyAccuracy": true,
+    "verifySingleAnswer": true,
+    "verifyAuthorship": true,
+    "verifyChallenging": true
+  }
+]
